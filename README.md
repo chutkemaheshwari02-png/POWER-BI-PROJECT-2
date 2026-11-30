@@ -122,7 +122,8 @@ The interactive dashboard supports better financial understanding and data-drive
 This project is intended for educational and analytical purposes only. It does not provide personalized financial or investment advice.
 # DASHBOARD REVIEW : -
 
-"C:\Users\SUMIT\Pictures\Screenshots\Screenshot 2026-11-30 125956.png"
+<img width="1096" height="521" alt="Screenshot 2026-11-30 125956" src="https://github.com/user-attachments/assets/f1f43877-86e9-40dc-8330-a9e3eb1c4c0b" />
+<img width="951" height="367" alt="Screenshot 2026-11-30 130007" src="https://github.com/user-attachments/assets/56db2595-a861-4b66-b92a-d8a61d9fc38e" />
 
-"C:\Users\SUMIT\Pictures\Screenshots\Screenshot 2026-11-30 130007.png"
+
 
