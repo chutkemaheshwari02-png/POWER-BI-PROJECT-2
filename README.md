@@ -122,7 +122,7 @@ The interactive dashboard supports better financial understanding and data-drive
 This project is intended for educational and analytical purposes only. It does not provide personalized financial or investment advice.
 # DASHBOARD REVIEW : -
 
-      <img width="1352" height="733" alt="Screenshot 2026-12-03 005519" src="https://github.com/user-attachments/assets/cc5795fa-f94c-498e-86e0-cdab2ca63aaa" />
+ <img width="1352" height="733" alt="Screenshot 2026-12-03 005519" src="https://github.com/user-attachments/assets/cc5795fa-f94c-498e-86e0-cdab2ca63aaa" />
 
 
 
